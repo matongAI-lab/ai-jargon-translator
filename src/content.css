@@ -1,0 +1,13 @@
+.baihua-glossary-term {
+  border-bottom: 1px dotted #0f766e !important;
+  cursor: help !important;
+  text-decoration: none !important;
+  background:
+    linear-gradient(180deg, transparent 64%, rgba(20, 184, 166, 0.16) 0) !important;
+  border-radius: 2px !important;
+}
+
+.baihua-glossary-term:focus {
+  outline: 2px solid rgba(20, 184, 166, 0.45) !important;
+  outline-offset: 2px !important;
+}

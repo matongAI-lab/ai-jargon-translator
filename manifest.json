@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "AI 黑话翻译器",
+  "description": "Hover AI and developer terms on any webpage and read plain Chinese explanations instantly.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "AI 黑话翻译器",
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": ["storage", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["data/terms.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

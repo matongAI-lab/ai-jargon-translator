@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 黑话翻译器"
+  short_description: "解释 Codex 和 AI 工作流里的专业术语"
+  default_prompt: "Use $ai-glossary to explain the technical terms in the previous Codex answer in plain Chinese."
+policy:
+  allow_implicit_invocation: true

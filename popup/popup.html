@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI 黑话翻译器</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <div>
+          <h1>AI 黑话翻译器</h1>
+          <p>网页实验版</p>
+        </div>
+        <label class="switch" aria-label="开启或关闭术语解释">
+          <input id="enabledToggle" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section class="status" id="statusText">正在读取状态</section>
+
+      <section class="metrics" aria-label="词库信息">
+        <div>
+          <strong id="termCount">--</strong>
+          <span>本地术语</span>
+        </div>
+        <div>
+          <strong>0.1</strong>
+          <span>MVP 版本</span>
+        </div>
+      </section>
+
+      <button id="rescanButton" class="button" type="button">重新扫描当前页面</button>
+
+      <p class="note">第一版使用本地词库，解释更快、更稳定，也不会上传网页内容。</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
